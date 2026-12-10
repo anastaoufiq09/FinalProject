@@ -20,4 +20,4 @@ This project implements a course management system using Java
 
 # Class Diagram 
 
-A UML class diagram will be created unsing Visual  Paradigm Online and added to this repository
+A UML class diagram will be created unsing Visual  Paradigm Online and added to this repository# FinalProject
